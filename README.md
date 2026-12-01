@@ -6,6 +6,7 @@ My Data Structures and Algorithms practice using Java
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -18,6 +19,7 @@ My Data Structures and Algorithms practice using Java
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0881-boats-to-save-people](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Sorting
@@ -34,6 +36,7 @@ My Data Structures and Algorithms practice using Java
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
