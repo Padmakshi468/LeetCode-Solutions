@@ -1,30 +1,29 @@
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-       int[] arr = new int[m];
-       for(int i=0;i<m;i++){
-        arr[i]=nums1[i];
-       } 
-       int p=0,q=0;
-       //arr --> p
-       //nums2 ---> q
-       int ind=0;
-       while(p<arr.length && q<nums2.length){
-        if(arr[p]<=nums2[q]){
-            nums1[ind++]=arr[p];
-            p++;
+        // for these kind of problems we need to fill from ending so that we dont miss any ele in the middle of process
+
+        int i=m-1,j=n-1;
+        int ind=nums1.length-1;
+    while(i>=0 && j>=0){
+        if(nums1[i]>=nums2[j]){
+            nums1[ind--]=nums1[i];
+            i--;
         }
         else{
-            nums1[ind++]=nums2[q];
-            q++;
+            nums1[ind--]=nums2[j];
+            j--;
         }
-       }
-       while(p<arr.length){
-        nums1[ind++]=arr[p];
-            p++;
-       }
-       while(q<nums2.length){
-        nums1[ind++]=nums2[q];
-            q++;
-       }
+    }
+    while(i>=0){
+        nums1[ind--]=nums1[i];
+        i--;
+    }
+    while(j>=0){
+        nums1[ind--]=nums2[j];
+        j--;
+    }
+
+
+       
     }
 }
