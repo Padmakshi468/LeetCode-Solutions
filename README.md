@@ -51,6 +51,7 @@ My Data Structures and Algorithms practice using Java
 ## String
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0392-is-subsequence](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
@@ -73,4 +74,12 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Hash Table
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
