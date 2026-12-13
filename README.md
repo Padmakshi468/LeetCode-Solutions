@@ -15,6 +15,7 @@ My Data Structures and Algorithms practice using Java
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0881-boats-to-save-people](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -22,12 +23,14 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0011-container-with-most-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0881-boats-to-save-people](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0881-boats-to-save-people](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Heap (Priority Queue)
@@ -58,6 +61,7 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Binary Search
 |  |
 | ------- |
@@ -82,4 +86,8 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
