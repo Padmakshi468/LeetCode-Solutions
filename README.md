@@ -62,6 +62,7 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
@@ -100,6 +101,7 @@ My Data Structures and Algorithms practice using Java
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -108,5 +110,6 @@ My Data Structures and Algorithms practice using Java
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
