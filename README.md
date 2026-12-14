@@ -63,6 +63,7 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Binary Search
 |  |
@@ -96,4 +97,16 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
