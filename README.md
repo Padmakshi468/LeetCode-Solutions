@@ -103,6 +103,7 @@ My Data Structures and Algorithms practice using Java
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
