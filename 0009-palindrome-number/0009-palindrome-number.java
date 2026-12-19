@@ -9,8 +9,7 @@ class Solution {
             temp = temp*10+mod;
             newn=newn/10;
         }
-        if(temp==x) return true;
-        else return false;
+        return temp==x;
         
     }
 }
