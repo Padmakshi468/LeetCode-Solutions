@@ -13,6 +13,7 @@ My Data Structures and Algorithms practice using Java
 | [0056-merge-intervals](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0283-move-zeroes) |
@@ -150,6 +151,7 @@ My Data Structures and Algorithms practice using Java
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
