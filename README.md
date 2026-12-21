@@ -143,4 +143,12 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
