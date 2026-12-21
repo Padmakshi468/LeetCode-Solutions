@@ -14,6 +14,7 @@ My Data Structures and Algorithms practice using Java
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
@@ -105,6 +106,7 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0009-palindrome-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [3099-harshad-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/3099-harshad-number) |
@@ -121,4 +123,24 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0583-delete-operation-for-two-strings) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
