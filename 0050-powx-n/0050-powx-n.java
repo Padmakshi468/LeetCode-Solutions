@@ -2,21 +2,17 @@ class Solution {
     public double myPow(double x, int n) {
         if(n==0)return 1.0;
         if(n==1)return x;
-        double t=(double)n;
-        if(n<0)
-        t=-(double)(n);
+        double temp=n;
+        if(n<0) temp=-temp;
+        double ans=myPow(x,(int)(temp/2));
        
-        double res = myPow(x,(int)t/2);
-        if(t%2==0)
-        {   if(n<0) return 1/(res*res);
-            else return (res*res);
-            }
-        else
-       { 
-        if(n<0)
-        return 1/(x*res*res);
-        else
-        return (x*res*res);}
-        
+        if(temp%2==0){
+            if(n>0)return ans*ans;
+            else return 1/(ans*ans);
+        }
+        else{
+            if(n>0) return ans*ans*x;
+            else return 1/(ans*ans*x);
+        }
     }
 }
