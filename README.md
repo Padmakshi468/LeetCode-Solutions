@@ -16,6 +16,7 @@ My Data Structures and Algorithms practice using Java
 | [0136-single-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
@@ -33,6 +34,7 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0056-merge-intervals](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0502-ipo](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0881-boats-to-save-people](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
@@ -74,6 +76,7 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Timsort
 |  |
 | ------- |
@@ -90,6 +93,7 @@ My Data Structures and Algorithms practice using Java
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -109,6 +113,7 @@ My Data Structures and Algorithms practice using Java
 | [0050-powx-n](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [3099-harshad-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/3099-harshad-number) |
@@ -155,5 +160,6 @@ My Data Structures and Algorithms practice using Java
 | ------- |
 | [0136-single-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Padmakshi468/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
