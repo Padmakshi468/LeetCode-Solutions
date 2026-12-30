@@ -3,7 +3,7 @@ class Solution {
         if(n==0)return 1.0;
         if(n==1)return x;
         double temp=n;
-        if(n<0) temp=-temp;
+        if(n<0) temp=-(double)n;
         double ans=myPow(x,(int)(temp/2));
        
         if(temp%2==0){
